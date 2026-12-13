@@ -2,7 +2,7 @@
 
 ## Project Information
 
-**Project Title:** Barangay Batasan Hills Online Document & ID Request System
+**Project Title:** Barangay Online Document & ID Request System
 
 **Developer(s):** Panganiban, Carl S./ Tapang, Hennessy A./ Delmita, Airon G./ Dionisio, Rayzel Anthony F.
 
