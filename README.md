@@ -17,7 +17,7 @@ This project is a web-based prototype that allows residents of Barangay Batasan 
 ## How to Open the Prototype
 
 1. Download or clone this repository.
-2. Locate the `prototite.html` file.
+2. Locate the `WebdevFinalProject.html` file.
 3. Double-click the HTML file.
 4. Open it using Google Chrome or Microsoft Edge.
 5. Explore the available pages and test the prototype's interactive features.
