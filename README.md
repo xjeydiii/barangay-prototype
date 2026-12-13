@@ -4,7 +4,7 @@
 
 **Project Title:** Barangay Online Document & ID Request System
 
-**Developer(s):** Panganiban, Carl S./ Tapang, Hennessy A./ Delmita, Airon G./ Dionisio, Rayzel Anthony F.
+**Developer(s):** Panganiban, Carl S./ Tapang, Hennessy A./ Delmita, Airon G./ Dionisio, Rayzel Anthony F./ Ronquillo, Charles Kenta
 
 **Section:** BSIT-3B
 
