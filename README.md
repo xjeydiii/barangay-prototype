@@ -1,4 +1,4 @@
-# Barangay Batasan Hills Online Document & ID Request System
+# Barangay Online Document & ID Request System
 
 ## Project Information
 
